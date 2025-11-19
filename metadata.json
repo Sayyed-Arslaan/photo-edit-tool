@@ -1,0 +1,5 @@
+{
+  "name": "Lumina AI Editor",
+  "description": "A professional-grade photo editor offering high-fidelity local editing with standard tools (Lightroom-style), custom color grading presets, and Gemini-powered image analysis for metadata and captions.",
+  "requestFramePermissions": []
+}
